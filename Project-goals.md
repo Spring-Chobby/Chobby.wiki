@@ -1,11 +1,11 @@
 Chobby is an ingame lobby and platform for playing games that use the SpringRTS engine.
 
 ### Target audience
-It's mainly geared towards new players with an emphasize on active play instead of chatting and idling.
+It's mainly geared towards new players with an emphasise on active play instead of chatting and idling.
 A clean and easy to understand interface is always preferred over one that might clutter it and present confusion, even if it causes a lack of features or requires more actions to achieve something.
 
 ### Configuration
-"Configurability is the root of all evil" is a core principal of the project. The fewer configuration options there are, the better. That said, configuration is meant to be done in three different ways:
+"Configurability is the root of all evil" is a core principle of the project. The fewer configuration options there are, the better. That said, configuration is meant to be done in three different ways:
   1. Settings window - here one can expect to be able to configure the most important options, similar to how it's done in most other games. This should cover the most common player requirements, but nothing too specific or arcane.
   2. User modifications through configuration files and custom widgets - this would allow for some major configuration of the default interface as well as some new elements that would fit in it. 
   3. Game branding (see below), where games can specify their own layouts.
