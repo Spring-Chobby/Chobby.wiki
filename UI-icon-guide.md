@@ -1,13 +1,13 @@
 ##License
-**All** images used for Chobby should have clear licensing terms to avoid future headaches. Make sure you double check and explicitly specify licensing terms when doing a pull request.
-The images should be licensed under CC0 (https://creativecommons.org/publicdomain/zero/1.0/), as this will give the potential derivatives most flexibility in all regards.
-If a newly added image is not made by the submitter, it needs to include a link to the original that should be kept for posterity reasons and can be used initially to check the licensing terms.
+**All** images used for Chobby should have clear licensing terms to avoid future headaches. Make sure you double check and explicitly specify licensing terms when doing a pull request.  
+The images should be licensed under CC0 (https://creativecommons.org/publicdomain/zero/1.0/), as this will give the potential derivatives most flexibility in all regards.  
+If a newly added image is not made by the submitter, it needs to include a link to the original that should be kept for posterity reasons and can be used initially to check the licensing terms.  
 
 ##Icon art direction
-TODO:
-Someone smart should write this, so we have a unified art direction between icons and chili skin. Icons may also want to be a skin. @Forboding_Angel pls
-The non-clickable icons should be like X
-The clickable icons should be like Y, different from X in way Z (e.g. use a visible background button?) that clearly informs the user that the icon is clickable.
+TODO:  
+Someone smart should write this, so we have a unified art direction between icons and chili skin. Icons may also want to be a skin. @Forboding_Angel pls  
+The non-clickable icons should be like X  
+The clickable icons should be like Y, different from X in way Z (e.g. use a visible background button?) that clearly informs the user that the icon is clickable.  
 
 
 ##Replacement images
