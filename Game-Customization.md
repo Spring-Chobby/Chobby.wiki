@@ -49,7 +49,7 @@ ZK:
 3) The third step involves creating a wrapper application that will download and start the correct engine with required dependencies. This is WIP, expect there to be a Python wrapper released which can be customized with the same `chobby_config.json` file. A **temporary** setup for testing Chobby without a wrapper can be achieved as follows:
 - Download an appropriate engine version and extract it to a folder.
 - Enter the engine folder and create an isolated.txt file in it.
-- Copy the above `chobby_cnofig.json` in it. Make sure it is corrected for the correct game or `LuaMenu` folder will need to be deleted for changes to take place.
+- Copy the above `chobby_config.json` in it. Make sure it is corrected for the correct game or `LuaMenu` folder will need to be deleted for changes to take place.
 - Download your game/maps and Chobby itself. For Chobby you can use the rapid version `chobby:test` if your changes are there, or you can download it in Git to make development easier.
 - Open springsettings.cfg and specify Chobby as the default LuaMenu: `DefaultLuaMenu = Chobby $VERSION` for Git and `DefaultLuaMenu = rapid://chobby:test` for rapid.
 - Run spring. This should now open Chobby customized for your game.
