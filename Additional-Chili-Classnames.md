@@ -1,6 +1,6 @@
-#Custom Classnames
+# Custom Classnames
 
-##Creating New Classnames
+## Creating New Classnames
 Creating new classnames in the skin.lua file is very simple. You can of course create them from scratch, but the classes that already exist are likely in perfect form to be copy, edited, and pasted as a new class.
 
 For example, lets say that we want to create a new custom button. If I look in the skin.lua file, I'll see a pre-made class called skin.button. It looks like this:
